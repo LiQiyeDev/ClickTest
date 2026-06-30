@@ -1,2 +1,0 @@
-# ClickTest
-A library test
